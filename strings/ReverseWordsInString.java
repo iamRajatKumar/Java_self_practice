@@ -1,6 +1,6 @@
 public class ReverseWordsInString {
     public static void main(String[] args) {
-        System.out.println(reverseWords("Hello World"));
+        System.out.println(reverseWords("Hello   World"));
     }
 
     public static String reverseWords(String str) {
@@ -15,20 +15,16 @@ public class ReverseWordsInString {
         for (int i = words.length - 1; i >= 0; i--) {
 
             // Step 4: Append the current word
-            if(!words[i].isEmpty()){
-                sb.append(words[i]);
-            }
-            
+            sb.append(words[i]);
+
             // Step 5: Handle spaces between words
-            if(i!=0){
+            if (i != 0) {
                 sb.append(" ");
             }
-            
+
         }
 
         // Step 6: Return the reversed words
         return sb.toString();
     }
 }
-
-
