@@ -5,7 +5,6 @@ public class WordFrequencyCount {
     public static void main(String[] args) {
 
         String str = "Java is easy Java is powerful";
-
         countWordFrequency(str);
     }
 
@@ -19,7 +18,6 @@ public class WordFrequencyCount {
             
             map.put(words[i], map.getOrDefault(words[i], 0) + 1);
             
-
         }
         for (Map.Entry<String, Integer> entry : map.entrySet()) {
             System.out.println(entry.getKey() + " = " + entry.getValue());
