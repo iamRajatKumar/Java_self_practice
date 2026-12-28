@@ -1,7 +1,9 @@
 public class SubstringIndex {
     public static void main(String[] args) {
         System.out.println(myIndexOf("programming","gram"));
-        System.out.println(myIndexOf("hello", ""));
+        System.out.println(myIndexOf("banana", "ana"));
+        System.out.println(myIndexOf("hello", "l"));
+        System.out.println(myIndexOf(null, "abc"));
     }
 
     public static int myIndexOf(String str, String sub) {

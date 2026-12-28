@@ -4,7 +4,7 @@ public class StringContainsMethod {
         // System.out.println(myContains("Hello World", "World")); // false
         System.out.println(myContains("programming", "pro"));
         System.out.println(myContains("Hello", ""));
-        System.out.println(myContains("", ""));
+        System.out.println(myContains("banana", "ana"));
     }
 
     public static boolean myContains(String str, String sub) {
